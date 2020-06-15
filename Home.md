@@ -1,5 +1,8 @@
 # wgd tutorial
 
+This tutorial is still in the making, but an incomplete guide is better than
+no guide.
+
 ## Installation
 
 First, installation. I have used wgd with Python3.5+ (3.5, 3.6, 3.7 and 3.8). I
