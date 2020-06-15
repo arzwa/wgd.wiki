@@ -1,7 +1,6 @@
-# wgd tutorial
-
-This tutorial is still in the making, but an incomplete guide is better than
-no guide.
+Here you can find a basic for using `wgd` to investigate potential genome
+duplications in genomic data. This tutorial is still in the making, but an
+incomplete guide is better than no guide.
 
 ## Installation
 
